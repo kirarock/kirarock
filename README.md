@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**kirarock/kirarock** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 🦦 KIRAROCK
 
-Here are some ideas to get you started:
+### Développement logiciel & Intelligence artificielle
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Bienvenue sur mon espace de partage de logiciels.
+
+</div>
+
+---
+
+## 💻 Mes logiciels
+
+### 🏷️ DanboLoutre
+
+Application dédiée à la gestion des tags Danbooru et à la
+création de prompts pour la génération d'images par IA.
+
+### 🌐 TradLoutre
+
+Application permettant la traduction automatisée de textes
+intégrés aux images.
+
+---
+
+<div align="center">
+
+**Kirarock**
+
+</div>
